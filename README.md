@@ -1,93 +1,94 @@
-# Smart Unit Converter (Command Line)
+# 🔄 Smart Unit Converter
 
-A Python command-line program for converting length, weight, and temperature. It validates user input and displays friendly errors instead of crashing.
+A simple and interactive command-line application developed using Python to convert values between different units of measurement.
 
-## Features
+## ✨ Features
 
-- **Length:** km, m, cm, inch
-- **Weight:** kg, g, lb
-- **Temperature:** C, F, K
-- Handles non-numeric values, unknown units, and temperatures below absolute zero.
-- Allows repeated conversions or quitting.
-- Includes automated tests using `pytest`.
+- Length conversion (Kilometers, Meters, Centimeters, Inches)
+- Weight conversion (Kilograms, Grams, Pounds)
+- Temperature conversion (Celsius, Fahrenheit, Kelvin)
+- Input validation and error handling
+- User-friendly menu system
+- Option to perform multiple conversions
 
-## Requirements
+## 🛠️ Technologies Used
 
-- Python 3.8+
-- pytest (for running tests)
+- Python 3
+- Pytest
+- Visual Studio Code
+- Git and GitHub
 
-## Run the converter
-
-Open a terminal in this project folder and run:
-
-```bash
-python converter.py
-```
-
-## Run the tests
-
-Install pytest if needed:
-
-```bash
-python -m pip install pytest
-```
-
-Then run:
-
-```bash
-python -m pytest
-```
-
-## Sample session
+## 📂 Project Structure
 
 ```text
-=== Smart Unit Converter ===
-
-Choose a category:
-1. Length
-2. Weight
-3. Temperature
-4. Quit
-Your choice: 3
-Temperature units: C, F, K
-Enter value: abc
-Please enter a valid number (for example, 12 or 3.5).
-Enter value: 100
-Convert from: C
-Convert to: F
-100 C = 212 F
-Convert again? (y/n): y
-
-Choose a category:
-1. Length
-2. Weight
-3. Temperature
-4. Quit
-Your choice: 4
-Goodbye!
-```
-
-## Project structure
-
-```text
-smart_unit_converter/
+smart-unit-converter/
+│
 ├── converter.py
 ├── README.md
+├── .gitignore
 └── tests/
     └── test_converter.py
 ```
 
-## Publish to GitHub
+## 🚀 How to Run
 
-1. Create a **public** repository on GitHub, for example `smart-unit-converter`.
-2. Open a terminal in this project folder.
-3. Run the following commands (replace the URL with your repository URL):
+**Step 1: Clone the repository**
 
 ```bash
-git init
-git add converter.py tests/test_converter.py README.md
-git commit -m "Add smart unit converter"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/smart-unit-converter.git
-git push -u origin main
+git clone https://github.com/subasri1011/smart-unit-converter.git
 ```
+
+**Step 2: Open the project folder**
+
+```bash
+cd smart-unit-converter
+```
+
+**Step 3: Run the program**
+
+```bash
+py converter.py
+```
+
+## 🧪 Run Tests
+
+Install pytest:
+
+```bash
+py -m pip install pytest
+```
+
+Run the tests:
+
+```bash
+py -m pytest -v
+```
+
+## 💻 Sample Output
+
+```text
+SMART UNIT CONVERTER
+
+1. Length Conversion
+2. Weight Conversion
+3. Temperature Conversion
+4. Exit
+
+Enter your choice: 3
+
+Enter temperature: 100
+From unit: c
+To unit: f
+
+100 c = 212 f
+```
+
+## 👩‍💻 Author
+
+**Subasri G**
+
+GitHub: [subasri1011](https://github.com/subasri1011)
+
+## 📄 License
+
+This project is open-source and available for educational purposes.
